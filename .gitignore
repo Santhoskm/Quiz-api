@@ -1,0 +1,66 @@
+# React Native
+node_modules/
+.expo/
+.expo-shared/
+*.jks
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+npm-debug.*
+*.log
+.cache/
+
+# iOS
+ios/Pods/
+ios/build/
+*.ipa
+
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+*.apk
+*.aab
+
+# Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+backend/venv/
+
+# Database
+*.sqlite3
+*.sqlite3-journal
+
+# Django static/media
+media/
+staticfiles/
+
+# Environment files
+.env
+.env.local
+.secrets/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
